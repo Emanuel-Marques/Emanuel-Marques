@@ -1,6 +1,6 @@
 <h1 align="center"> Olá, sou Emanuel Marques👋</h1>
 <ul>
-  <li>🔭 Fullstack Developer</li>
+  <li>Engenheiro de Software</li>
   <li>⚡ Curiosidade: Sou apaixonado por tecnologias.</li>
 </ul>
 
